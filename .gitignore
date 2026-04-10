@@ -1,0 +1,16 @@
+# Большие файлы данных
+*.csv
+*.xlsx
+*.zip
+*.pkl
+*.joblib
+
+# Кэш Jupyter
+.ipynb_checkpoints/
+
+# Виртуальное окружение
+venv/
+.venv/
+
+# Системные файлы macOS
+.DS_Store
